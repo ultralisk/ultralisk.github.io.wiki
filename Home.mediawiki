@@ -1,0 +1,8 @@
+Welcome to the YANGMART wiki!
+
+`
+
+printf("Hello");
+Console.WriteLine("Hello");
+
+`
