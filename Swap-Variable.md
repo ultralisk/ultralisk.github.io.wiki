@@ -10,7 +10,6 @@ for (int i = 0; i < iterations; ++i) {
 }
 
 // Temporary Variable Swap
-timer.Start();
 for (int i = 0; i < iterations; ++i) {
     //int tmp = numbers[0];
     //numbers[0] = numbers[1];
